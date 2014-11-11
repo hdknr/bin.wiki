@@ -1,5 +1,6 @@
 Welcome to the bin wiki!
 
+# vimproc's DLL: "/root/.vim/bundle/vimproc/autoload/vimproc_linux64.so" is not found.
 
 ~~~
 hdknr@ubuntu:~$ cd .vim/bundle/vimproc
