@@ -1,5 +1,14 @@
 Welcome to the bin wiki!
 
+
+# neobundle
+~~~
+[neobundle] neobundle#rc() is deprecated function.
+[neobundle] It will be removed in the next version.
+[neobundle] Please use neobundle#begin()/neobundle#end() instead.
+~~~
+
+
 # vimproc's DLL: "/root/.vim/bundle/vimproc/autoload/vimproc_linux64.so" is not found.
 
 ~~~
