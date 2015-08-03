@@ -3,6 +3,7 @@ Welcome to the bin wiki!
 # Brackets
 
 - http://brackets.io/
+- [Bracketsの機能紹介、使い方解説](http://qiita.com/assialiholic/items/c8137321c7599a168b16)
 
 # Visual Studio Code
 
