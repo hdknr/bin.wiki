@@ -1,5 +1,9 @@
 Welcome to the bin wiki!
 
+# Brackets
+
+- http://brackets.io/
+
 # Visual Studio Code
 
 - https://code.visualstudio.com/ 
