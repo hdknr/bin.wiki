@@ -1,5 +1,9 @@
 Welcome to the bin wiki!
 
+# Atom
+
+- [Open Atom editor from command line](https://stackoverflow.com/questions/22390709/open-atom-editor-from-command-line)
+- "`Atom`" > "`Install Command Shell`" : `atom` and `apm` command 
 
 # neobundle
 ~~~
