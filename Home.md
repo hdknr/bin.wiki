@@ -15,6 +15,10 @@ $ open -a brackets .
 - https://code.visualstudio.com/ 
 - [Setting up Visual Studio Code](https://code.visualstudio.com/Docs/setup)
 
+~~~bash
+$ open -b "com.microsoft.VSCode" .
+~~~
+
 # Atom
 
 - https://atom.io/ ![Atom](https://atom.io/assets/logo@2x-c176b8eb889c898f7abc20c276b6cfac.png)
