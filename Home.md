@@ -6,6 +6,10 @@ Welcome to the bin wiki!
 - [Troubleshooting](https://github.com/adobe/brackets/wiki/Troubleshooting)
 - [Bracketsの機能紹介、使い方解説](http://qiita.com/assialiholic/items/c8137321c7599a168b16)
 
+~~~bash
+$ open -a brackets .
+~~~
+
 # Visual Studio Code
 
 - https://code.visualstudio.com/ 
