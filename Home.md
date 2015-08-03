@@ -2,8 +2,10 @@ Welcome to the bin wiki!
 
 # Atom
 
+- https://atom.io/ ![Atom](https://atom.io/assets/logo@2x-c176b8eb889c898f7abc20c276b6cfac.png)
 - [Open Atom editor from command line](https://stackoverflow.com/questions/22390709/open-atom-editor-from-command-line)
 - "`Atom`" > "`Install Command Shell`" : `atom` and `apm` command 
+
 
 # neobundle
 ~~~
