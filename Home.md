@@ -1,5 +1,11 @@
 Welcome to the bin wiki!
 
+# MacVim
+
+~~~
+$ open -a macvim
+~~~
+
 # Brackets
 
 - http://brackets.io/
