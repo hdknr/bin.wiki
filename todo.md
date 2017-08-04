@@ -5,7 +5,7 @@ $ sudo apt-get update
 ~~~~
 
 ~~~bash
-$ sudo apt-get install git
+$ sudo apt-get install git tmux -y
 ~~~
 
 ~~~bash
