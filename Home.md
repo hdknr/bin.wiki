@@ -1,5 +1,7 @@
 Welcome to the bin wiki!
 
+- [todo](todo)
+
 # MacVim
 
 ~~~
