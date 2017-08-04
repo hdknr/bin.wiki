@@ -3,3 +3,7 @@
 ~~~bash
 $ sudo apt-get update
 ~~~~
+
+~~~bash
+$ sudo apt-get install git
+~~~
