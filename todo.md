@@ -7,3 +7,7 @@ $ sudo apt-get update
 ~~~bash
 $ sudo apt-get install git
 ~~~
+
+~~~bash
+$ git clone -b debian https://github.com/hdknr/bin.git
+~~~
