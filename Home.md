@@ -1,5 +1,6 @@
 Welcome to the bin wiki!
 
+- [VSCode](VSCode)
 - [todo](todo)
 
 # MacVim
