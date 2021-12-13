@@ -12,7 +12,7 @@ code --install-extension GraphQL.vscode-graphql
 code --install-extension hediet.vscode-drawio
 code --install-extension HexcodeTechnologies.vscode-prettydiff
 code --install-extension johnpapa.vscode-peacock
-code --install-extension jpoissonnier.vscode-styled-components
+code --install-extension styled-components.vscode-styled-components
 code --install-extension lonefy.vscode-JS-CSS-HTML-formatter
 code --install-extension mechatroner.rainbow-csv
 code --install-extension mrorz.language-gettext
